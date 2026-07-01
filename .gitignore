@@ -1,0 +1,48 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+
+# Android
+android/local.properties
+android/key.properties
+android/*.jks
+android/*.keystore
+android/app/google-services.json
+
+# iOS
+ios/Runner/GoogleService-Info.plist
+ios/Flutter/flutter_export_environment.sh
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+.firebaserc
+firebase.json
+
+# Environment & Secrets
+*.env
+.env
+*.pem
+*.key
+secrets/
+config/secrets.dart
+
+# macOS
+.DS_Store
+*.swp
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Web
+web/firebase-config.jsandroid/app/google-services.json.bak.json
+*.bak.json
